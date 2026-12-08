@@ -95,7 +95,7 @@ export function HeroScience() {
       id="home"
       ref={sectionRef}
       onMouseMove={handleMouseMove}
-      className="bg-two-tone-canvas relative isolate flex min-h-screen items-center overflow-hidden pt-20 text-white"
+      className="relative isolate flex min-h-screen items-center overflow-hidden pt-20 text-white"
     >
       {/* Subtle open atmospheric geometry */}
       <div

@@ -336,7 +336,7 @@ export function ProductWorldView({
   }, [medicine.worldId, medicine.slug]);
 
   return (
-    <div ref={containerRef} className="bg-two-tone-canvas min-h-screen text-white">
+    <div ref={containerRef} className="min-h-screen text-white">
       <div className="mx-auto max-w-7xl px-6 pt-32 pb-16 sm:px-10 sm:pt-36 sm:pb-24 lg:px-16 lg:pt-40 lg:pb-28">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <nav

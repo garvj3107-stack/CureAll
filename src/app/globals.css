@@ -32,7 +32,7 @@ body {
   overflow-x: hidden;
 }
 
-/* Serene BioAge-inspired two-tone cosmic violet-to-indigo-slate gradient canvas */
+/* Single unified continuous gradient across the entire site & all pages */
 .bg-two-tone-canvas {
   background-color: #0b0418;
   background-image:
@@ -40,6 +40,8 @@ body {
     radial-gradient(ellipse 70% 65% at 88% 38%, rgba(114, 76, 178, 0.3), transparent 60%),
     radial-gradient(ellipse 80% 55% at 72% 95%, rgba(84, 132, 186, 0.28), transparent 65%),
     linear-gradient(155deg, #0b0418 0%, #1d0e36 52%, #1d234a 100%);
+  background-attachment: fixed;
+  background-size: 100% 100%;
 }
 
 .two-tone-card {

@@ -3,7 +3,7 @@ import { ArrowLeft, Pill } from "lucide-react";
 
 export default function NotFound() {
   return (
-    <div className="bg-two-tone-canvas flex min-h-screen flex-col items-center justify-center px-4 pt-32 pb-24 text-center text-white">
+    <div className="flex min-h-screen flex-col items-center justify-center px-4 pt-32 pb-24 text-center text-white">
       <span className="inline-flex h-14 w-14 items-center justify-center rounded-2xl border border-[#A56CFF]/40 bg-[#1C0835] text-[#C59BFF]">
         <Pill className="h-7 w-7" />
       </span>

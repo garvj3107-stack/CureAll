@@ -29,7 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${outfit.variable} ${outfit.className} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#090211] font-sans text-white selection:bg-[#A56CFF]/35 selection:text-white">
+      <body className="bg-two-tone-canvas min-h-full flex flex-col font-sans text-white selection:bg-[#A774FF]/35 selection:text-white">
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />

@@ -72,13 +72,8 @@ export function BusinessAreas() {
     <section
       id="business-areas"
       ref={sectionRef}
-      className="bg-two-tone-canvas relative overflow-hidden border-b border-white/[0.06] pt-36 pb-28 text-white sm:pt-44 sm:pb-36 lg:pt-48 lg:pb-44"
+      className="relative overflow-hidden pt-36 pb-28 text-white sm:pt-44 sm:pb-36 lg:pt-48 lg:pb-44"
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute right-0 top-16 h-96 w-96 rounded-full bg-gradient-to-br from-[#A774FF]/14 to-[#72C4EC]/10 blur-3xl"
-      />
-
       <div className="relative mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="js-ba-scroll max-w-2xl space-y-5">
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#72C4EC]">

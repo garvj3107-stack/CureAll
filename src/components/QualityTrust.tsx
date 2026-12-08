@@ -65,7 +65,7 @@ export function QualityTrust() {
     <section
       id="quality-trust"
       ref={sectionRef}
-      className="bg-two-tone-canvas relative overflow-hidden border-b border-white/[0.06] pt-36 pb-28 text-white sm:pt-44 sm:pb-36 lg:pt-48 lg:pb-44"
+      className="relative overflow-hidden pt-36 pb-28 text-white sm:pt-44 sm:pb-36 lg:pt-48 lg:pb-44"
     >
       <div
         aria-hidden="true"

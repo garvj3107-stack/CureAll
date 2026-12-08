@@ -59,13 +59,8 @@ export function AboutStory() {
     <section
       id="about-cureall"
       ref={sectionRef}
-      className="bg-two-tone-canvas relative overflow-hidden border-b border-white/[0.06] pt-36 pb-28 text-white sm:pt-44 sm:pb-36 lg:pt-48 lg:pb-44"
+      className="relative overflow-hidden pt-36 pb-28 text-white sm:pt-44 sm:pb-36 lg:pt-48 lg:pb-44"
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-32 top-24 h-96 w-96 rounded-full bg-gradient-to-br from-[#A774FF]/14 to-[#72C4EC]/10 blur-3xl"
-      />
-
       <div className="relative mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="grid gap-16 lg:grid-cols-12 lg:items-start lg:gap-24">
           <div className="space-y-6 lg:sticky lg:top-32 lg:col-span-5">

@@ -4,7 +4,7 @@ import { CONTACT_DETAILS } from "@/data/pharma";
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-white/[0.06] bg-[#0B0418] text-[#C8BDDF]/85">
+    <footer className="text-[#C8BDDF]/85">
       <div className="mx-auto max-w-7xl px-6 py-20 sm:px-10 sm:py-24 lg:px-16">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4 lg:gap-14">
           <div className="space-y-5">
