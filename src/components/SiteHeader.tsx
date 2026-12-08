@@ -24,7 +24,7 @@ const ALL_NAV_LINKS = [...LEFT_NAV_LINKS, ...RIGHT_NAV_LINKS];
 export function BrandLogo() {
   return (
     <span className="inline-flex items-center">
-      <span className="inline-flex h-10 items-center justify-center overflow-hidden rounded-lg bg-white px-2.5 py-1 shadow-sm ring-1 ring-white/15">
+      <span className="inline-flex h-10 items-center justify-center overflow-hidden rounded-lg bg-white/95 px-2.5 py-1 shadow-sm transition hover:bg-white">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/cure.jpeg"
@@ -39,18 +39,27 @@ export function BrandLogo() {
 export function SiteHeader() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     if (!headerRef.current) return;
     const anim = animate(headerRef.current, {
       opacity: [0, 1],
-      translateY: [-10, 0],
+      translateY: [-8, 0],
       duration: 650,
       ease: "outCubic",
     });
+
+    function onScroll() {
+      setScrolled(window.scrollY > 24);
+    }
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+
     return () => {
       anim.revert();
+      window.removeEventListener("scroll", onScroll);
     };
   }, []);
 
@@ -61,7 +70,11 @@ export function SiteHeader() {
   return (
     <header
       ref={headerRef}
-      className="sticky top-0 z-50 border-b border-white/[0.06] bg-[#0B0418]/70 backdrop-blur-xl"
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
+        scrolled || mobileOpen
+          ? "bg-[#0B0418]/55 backdrop-blur-xl"
+          : "bg-transparent"
+      }`}
     >
       <div className="mx-auto flex h-24 max-w-7xl items-center justify-between px-6 sm:px-10 lg:px-16">
         <div className="flex items-center gap-10 lg:gap-12">
@@ -84,7 +97,7 @@ export function SiteHeader() {
                   key={item.href}
                   href={item.href}
                   className={`group relative py-2 text-xs font-medium uppercase tracking-[0.16em] transition-colors ${
-                    active ? "text-white" : "text-white/75 hover:text-white"
+                    active ? "text-white" : "text-white/80 hover:text-white"
                   }`}
                 >
                   <span>{item.label}</span>
@@ -110,7 +123,7 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={`group relative py-2 text-xs font-medium uppercase tracking-[0.16em] transition-colors ${
-                  active ? "text-white" : "text-white/75 hover:text-white"
+                  active ? "text-white" : "text-white/80 hover:text-white"
                 }`}
               >
                 <span>{item.label}</span>
@@ -129,14 +142,14 @@ export function SiteHeader() {
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-expanded={mobileOpen}
           aria-label="Toggle navigation menu"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-white/80 hover:text-white lg:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/15 bg-white/5 text-white/85 hover:text-white lg:hidden"
         >
           {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-white/10 bg-[#0B0418]/95 px-6 py-6 backdrop-blur-xl lg:hidden">
+        <div className="bg-[#0B0418]/85 px-6 py-6 backdrop-blur-xl lg:hidden">
           <nav className="flex flex-col gap-2" aria-label="Mobile navigation">
             {ALL_NAV_LINKS.map((item) => {
               const active = isActiveRoute(item.href);
@@ -148,7 +161,7 @@ export function SiteHeader() {
                   className={`rounded-xl px-4 py-3 text-xs font-medium uppercase tracking-[0.16em] transition ${
                     active
                       ? "bg-gradient-to-r from-[#A774FF]/25 to-[#72C4EC]/20 text-white"
-                      : "text-white/75 hover:bg-white/5 hover:text-white"
+                      : "text-white/80 hover:bg-white/5 hover:text-white"
                   }`}
                 >
                   {item.label}

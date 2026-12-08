@@ -105,7 +105,7 @@ export function ContactSection() {
     <section
       id="contact"
       ref={sectionRef}
-      className="bg-[#0B0418] py-28 text-white sm:py-36 lg:py-44"
+      className="bg-two-tone-canvas pt-36 pb-28 text-white sm:pt-44 sm:pb-36 lg:pt-48 lg:pb-44"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="js-contact-reveal max-w-2xl space-y-5">

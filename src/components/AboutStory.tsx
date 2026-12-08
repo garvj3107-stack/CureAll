@@ -59,7 +59,7 @@ export function AboutStory() {
     <section
       id="about-cureall"
       ref={sectionRef}
-      className="relative overflow-hidden border-b border-white/[0.06] bg-[#0B0418] py-28 text-white sm:py-36 lg:py-44"
+      className="bg-two-tone-canvas relative overflow-hidden border-b border-white/[0.06] pt-36 pb-28 text-white sm:pt-44 sm:pb-36 lg:pt-48 lg:pb-44"
     >
       <div
         aria-hidden="true"

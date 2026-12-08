@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function LegalPage() {
   return (
-    <div className="bg-two-tone-canvas min-h-screen px-6 py-24 text-white sm:px-10 sm:py-32 lg:px-16">
+    <div className="bg-two-tone-canvas min-h-screen px-6 pt-36 pb-24 text-white sm:px-10 sm:pt-40 sm:pb-32 lg:px-16">
       <div className="mx-auto max-w-4xl">
         <Link
           href="/"

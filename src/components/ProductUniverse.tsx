@@ -157,7 +157,7 @@ export function ProductUniverse() {
     <section
       id="product-universe"
       ref={sectionRef}
-      className="bg-two-tone-canvas relative border-b border-white/[0.06] py-28 text-white sm:py-36 lg:py-44"
+      className="bg-two-tone-canvas relative border-b border-white/[0.06] pt-36 pb-28 text-white sm:pt-44 sm:pb-36 lg:pt-48 lg:pb-44"
     >
       <div className="relative mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
