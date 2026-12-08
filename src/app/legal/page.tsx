@@ -11,34 +11,34 @@ export const metadata: Metadata = {
 
 export default function LegalPage() {
   return (
-    <div className="bg-two-tone-canvas min-h-screen px-4 py-14 text-white sm:px-6 lg:px-8">
+    <div className="bg-two-tone-canvas min-h-screen px-6 py-24 text-white sm:px-10 sm:py-32 lg:px-16">
       <div className="mx-auto max-w-4xl">
         <Link
           href="/"
-          className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#67C6ED] hover:text-white"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#72C4EC] hover:text-white"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
           Back to Home
         </Link>
 
-        <h1 className="mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl">
+        <h1 className="mt-6 text-4xl font-medium tracking-tight text-white sm:text-5xl">
           Legal &amp; Medical{" "}
-          <span className="two-tone-gradient-text">Disclaimer</span>
+          <span className="text-[#A774FF]">Disclaimer</span>
         </h1>
-        <p className="mt-2 text-sm text-[#C2B6DC]">
+        <p className="mt-3 text-sm text-[#C8BDDF]/80">
           09 — Legal / Regulatory Notice for {CONTACT_DETAILS.companyName}
         </p>
 
-        <div className="mt-8 space-y-6">
+        <div className="mt-12 space-y-8">
           <section
             id="disclaimer"
-            className="two-tone-card rounded-3xl border-[#67C6ED]/40 p-6 sm:p-8"
+            className="two-tone-card rounded-3xl border-[#72C4EC]/40 p-8 sm:p-10"
           >
-            <div className="flex items-center gap-2 text-base font-semibold text-[#9CE6F8]">
-              <ShieldAlert className="h-5 w-5 text-[#67C6ED]" />
+            <div className="flex items-center gap-2.5 text-base font-medium text-[#72C4EC]">
+              <ShieldAlert className="h-5 w-5 text-[#72C4EC]" />
               Medical Disclaimer
             </div>
-            <p className="mt-3 text-sm leading-relaxed text-[#C2B6DC]">
+            <p className="mt-4 text-sm leading-[1.75] text-[#C8BDDF]/85 sm:text-base">
               This website is an informational digital catalogue and company
               presentation platform for {CONTACT_DETAILS.companyName}. It is not
               an e-commerce storefront and does not provide medical advice,
@@ -48,9 +48,9 @@ export default function LegalPage() {
             </p>
           </section>
 
-          <section id="privacy" className="two-tone-card rounded-3xl p-6 sm:p-8">
-            <h2 className="text-xl font-semibold text-white">Privacy Policy</h2>
-            <p className="mt-3 text-sm leading-relaxed text-[#C2B6DC]">
+          <section id="privacy" className="two-tone-card rounded-3xl p-8 sm:p-10">
+            <h2 className="text-xl font-medium text-white">Privacy Policy</h2>
+            <p className="mt-4 text-sm leading-[1.75] text-[#C8BDDF]/85 sm:text-base">
               Any contact details entered into the enquiry form on this site are
               used solely to organize your business, product, or partnership
               enquiry with {CONTACT_DETAILS.companyName}. No automated tracking
@@ -59,11 +59,11 @@ export default function LegalPage() {
             </p>
           </section>
 
-          <section id="terms" className="two-tone-card rounded-3xl p-6 sm:p-8">
-            <h2 className="text-xl font-semibold text-white">
+          <section id="terms" className="two-tone-card rounded-3xl p-8 sm:p-10">
+            <h2 className="text-xl font-medium text-white">
               Terms &amp; Conditions
             </h2>
-            <p className="mt-3 text-sm leading-relaxed text-[#C2B6DC]">
+            <p className="mt-4 text-sm leading-[1.75] text-[#C8BDDF]/85 sm:text-base">
               Product compositions, pack presentations, indications, and storage
               directives are presented from supplied {CONTACT_DETAILS.companyName}{" "}
               brochures for reference by healthcare professionals, investors, and

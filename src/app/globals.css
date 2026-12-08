@@ -1,16 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --tone-base: #090211;
-  --tone-surface: #140527;
-  --tone-surface-elevated: #1c0835;
-  --tone-muted: #c2b6dc;
-  --tone-lavender: #c9b9f2;
-  --tone-violet: #a56cff;
-  --tone-violet-bright: #c59bff;
-  --tone-cyan: #67c6ed;
-  --tone-cyan-bright: #9ce6f8;
-  --tone-border: rgba(165, 108, 255, 0.22);
+  --tone-base: #0b0418;
+  --tone-surface: #15092b;
+  --tone-surface-elevated: #1e103b;
+  --tone-muted: #c8bddf;
+  --tone-lavender: #d6caf2;
+  --tone-violet: #a774ff;
+  --tone-violet-soft: #9664f6;
+  --tone-cyan: #72c4ec;
+  --tone-border: rgba(255, 255, 255, 0.09);
 }
 
 @theme inline {
@@ -22,38 +21,40 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: #090211;
+  background-color: #0b0418;
   font-family: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
 }
 
 body {
-  background-color: #090211;
+  background-color: #0b0418;
   color: #ffffff;
   font-family: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
   overflow-x: hidden;
 }
 
-/* Single two-tone gradient canvas: Deep Cosmic Violet (#090211) + Violet (#A56CFF) to Cyan (#67C6ED) */
+/* Serene BioAge-inspired two-tone cosmic violet-to-indigo-slate gradient canvas */
 .bg-two-tone-canvas {
-  background-color: #090211;
+  background-color: #0b0418;
   background-image:
-    radial-gradient(circle at 16% 14%, rgba(165, 108, 255, 0.2), transparent 46%),
-    radial-gradient(circle at 84% 22%, rgba(103, 198, 237, 0.16), transparent 44%),
-    radial-gradient(circle at 50% 85%, rgba(165, 108, 255, 0.14), transparent 52%);
+    radial-gradient(ellipse 75% 65% at 15% 55%, rgba(124, 72, 198, 0.34), transparent 62%),
+    radial-gradient(ellipse 70% 65% at 88% 38%, rgba(114, 76, 178, 0.3), transparent 60%),
+    radial-gradient(ellipse 80% 55% at 72% 95%, rgba(84, 132, 186, 0.28), transparent 65%),
+    linear-gradient(155deg, #0b0418 0%, #1d0e36 52%, #1d234a 100%);
 }
 
 .two-tone-card {
   background: linear-gradient(
-    145deg,
-    rgba(28, 8, 53, 0.86),
-    rgba(12, 3, 24, 0.94)
+    150deg,
+    rgba(255, 255, 255, 0.045),
+    rgba(167, 116, 255, 0.04) 55%,
+    rgba(114, 196, 236, 0.03)
   );
-  border: 1px solid rgba(165, 108, 255, 0.2);
-  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(18px);
 }
 
 .two-tone-gradient-text {
-  background: linear-gradient(90deg, #c59bff 0%, #a56cff 45%, #67c6ed 100%);
+  background: linear-gradient(90deg, #b88cff 0%, #9f6bff 50%, #78c4ec 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -63,10 +64,10 @@ body {
   border-radius: 12px;
   background: linear-gradient(
     135deg,
-    rgba(165, 108, 255, 0.3),
-    rgba(103, 198, 237, 0.24)
+    rgba(167, 116, 255, 0.28),
+    rgba(114, 196, 236, 0.2)
   );
-  border: 1px solid rgba(165, 108, 255, 0.45);
+  border: 1px solid rgba(167, 116, 255, 0.42);
   color: #ffffff;
   transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -74,11 +75,11 @@ body {
 .two-tone-pill-btn:hover {
   background: linear-gradient(
     135deg,
-    rgba(165, 108, 255, 0.52),
-    rgba(103, 198, 237, 0.4)
+    rgba(167, 116, 255, 0.46),
+    rgba(114, 196, 236, 0.32)
   );
-  border-color: rgba(103, 198, 237, 0.78);
-  box-shadow: 0 0 28px rgba(165, 108, 255, 0.28);
+  border-color: rgba(114, 196, 236, 0.72);
+  box-shadow: 0 0 28px rgba(167, 116, 255, 0.24);
   transform: translateY(-2px);
 }
 

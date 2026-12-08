@@ -72,30 +72,29 @@ export function BusinessAreas() {
     <section
       id="business-areas"
       ref={sectionRef}
-      className="relative overflow-hidden border-b border-[#A56CFF]/20 bg-[#090211] py-20 text-white sm:py-28"
+      className="relative overflow-hidden border-b border-white/[0.06] bg-[#0B0418] py-28 text-white sm:py-36 lg:py-44"
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute right-0 top-10 h-96 w-96 rounded-full bg-gradient-to-br from-[#A56CFF]/15 to-[#67C6ED]/12 blur-3xl"
+        className="pointer-events-none absolute right-0 top-16 h-96 w-96 rounded-full bg-gradient-to-br from-[#A774FF]/14 to-[#72C4EC]/10 blur-3xl"
       />
 
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="js-ba-scroll max-w-2xl space-y-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#67C6ED]">
+      <div className="relative mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
+        <div className="js-ba-scroll max-w-2xl space-y-5">
+          <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#72C4EC]">
             04 — What We Do
           </p>
-          <h2 className="text-3xl font-semibold tracking-tight text-white sm:text-5xl">
-            Business{" "}
-            <span className="two-tone-gradient-text">Areas</span>
+          <h2 className="text-3xl font-medium tracking-tight text-white sm:text-5xl">
+            Business <span className="text-[#A774FF]">Areas</span>
           </h2>
-          <p className="text-sm leading-relaxed text-[#C2B6DC] sm:text-base">
+          <p className="text-base leading-relaxed text-[#C8BDDF]/85 sm:text-lg">
             Select an operational pillar to explore how CUREALL
             PHARMACEUTICALS connects science with patients and partners.
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 lg:grid-cols-12">
-          <div className="js-ba-scroll space-y-2.5 lg:col-span-5">
+        <div className="mt-16 grid gap-10 lg:grid-cols-12 lg:gap-14">
+          <div className="js-ba-scroll space-y-4 lg:col-span-5">
             {BUSINESS_AREAS.map((area, index) => {
               const active = area.id === current.id;
               const Icon = AREA_ICONS[area.id] ?? FlaskConical;
@@ -104,30 +103,30 @@ export function BusinessAreas() {
                   key={area.id}
                   type="button"
                   onClick={() => handleSelectArea(area.id)}
-                  className={`group flex w-full items-center justify-between rounded-2xl border p-4 text-left transition ${
+                  className={`group flex w-full items-center justify-between rounded-2xl border p-5 text-left transition ${
                     active
-                      ? "border-[#67C6ED]/65 bg-gradient-to-r from-[#1C0835] to-[#121636] shadow-lg shadow-[#A56CFF]/15"
-                      : "border-[#A56CFF]/20 bg-[#140527]/70 hover:border-[#A56CFF]/45 hover:bg-[#1C0835]/75"
+                      ? "border-[#A774FF]/65 bg-white/[0.06] shadow-lg shadow-[#A774FF]/10"
+                      : "border-white/[0.08] bg-white/[0.02] hover:border-white/25 hover:bg-white/[0.04]"
                   }`}
                 >
-                  <div className="flex items-center gap-3.5">
+                  <div className="flex items-center gap-4">
                     <span
-                      className={`inline-flex h-10 w-10 items-center justify-center rounded-xl transition ${
+                      className={`inline-flex h-11 w-11 items-center justify-center rounded-xl transition ${
                         active
-                          ? "bg-gradient-to-br from-[#A56CFF] to-[#67C6ED] text-white"
-                          : "bg-[#090211] text-[#C2B6DC] group-hover:text-[#67C6ED]"
+                          ? "bg-gradient-to-br from-[#A774FF] to-[#72C4EC] text-white"
+                          : "bg-white/[0.05] text-[#C8BDDF] group-hover:text-[#72C4EC]"
                       }`}
                     >
                       <Icon className="h-5 w-5" />
                     </span>
                     <div>
-                      <span className="tabular-nums text-[10px] font-bold text-[#C9B9F2]/60">
+                      <span className="tabular-nums text-[10px] font-semibold text-[#C8BDDF]/55">
                         0{index + 1}
                       </span>
-                      <p className="text-sm font-semibold tracking-wide text-white">
+                      <p className="text-sm font-medium tracking-wide text-white">
                         {area.title}
                       </p>
-                      <p className="text-xs text-[#C2B6DC]/80">
+                      <p className="mt-0.5 text-xs text-[#C8BDDF]/75">
                         {area.actionLabel}
                       </p>
                     </div>
@@ -135,8 +134,8 @@ export function BusinessAreas() {
                   <ArrowRight
                     className={`h-4 w-4 shrink-0 transition-transform ${
                       active
-                        ? "translate-x-0.5 text-[#67C6ED]"
-                        : "text-[#C2B6DC]/50 group-hover:translate-x-0.5 group-hover:text-[#C59BFF]"
+                        ? "translate-x-0.5 text-[#72C4EC]"
+                        : "text-white/35 group-hover:translate-x-0.5 group-hover:text-[#A774FF]"
                     }`}
                   />
                 </button>
@@ -147,53 +146,53 @@ export function BusinessAreas() {
           <div className="js-ba-scroll lg:col-span-7">
             <div
               ref={panelRef}
-              className="two-tone-card flex h-full flex-col justify-between rounded-3xl p-7 shadow-2xl sm:p-10"
+              className="two-tone-card flex h-full flex-col justify-between rounded-3xl p-8 shadow-2xl sm:p-12"
             >
               <div>
-                <div className="flex items-center justify-between border-b border-[#A56CFF]/20 pb-5">
-                  <div className="inline-flex items-center gap-3">
-                    <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl border border-[#A56CFF]/40 bg-gradient-to-br from-[#A56CFF]/25 to-[#67C6ED]/20 text-[#9CE6F8]">
+                <div className="flex items-center justify-between border-b border-white/[0.08] pb-6">
+                  <div className="inline-flex items-center gap-3.5">
+                    <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl border border-[#A774FF]/35 bg-[#A774FF]/15 text-[#72C4EC]">
                       <CurrentIcon className="h-5 w-5" />
                     </span>
-                    <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#67C6ED]">
+                    <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#72C4EC]">
                       {current.title}
                     </span>
                   </div>
-                  <span className="rounded-full border border-[#A56CFF]/30 bg-[#090211]/65 px-3 py-1 text-xs font-medium text-[#C9B9F2]">
+                  <span className="rounded-full border border-white/15 bg-white/[0.04] px-3.5 py-1 text-xs font-medium text-[#C8BDDF]">
                     Active Focus
                   </span>
                 </div>
 
-                <h3 className="mt-6 text-2xl font-semibold text-white sm:text-3xl">
+                <h3 className="mt-8 text-2xl font-medium text-white sm:text-3xl">
                   {current.actionLabel}
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-[#C2B6DC] sm:text-base">
+                <p className="mt-4 text-sm leading-[1.75] text-[#C8BDDF]/85 sm:text-base sm:leading-[1.75]">
                   {current.summary}
                 </p>
 
-                <ul className="mt-6 space-y-3">
+                <ul className="mt-8 space-y-3.5">
                   {current.highlights.map((point) => (
                     <li
                       key={point}
-                      className="flex items-start gap-3 rounded-2xl border border-[#A56CFF]/18 bg-[#090211]/60 px-4 py-3 text-sm text-[#C2B6DC]"
+                      className="flex items-start gap-3.5 rounded-2xl border border-white/[0.07] bg-white/[0.025] px-5 py-4 text-sm text-[#C8BDDF]/90"
                     >
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#67C6ED]" />
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#72C4EC]" />
                       <span>{point}</span>
                     </li>
                   ))}
                 </ul>
               </div>
 
-              <div className="mt-8 flex items-center justify-between border-t border-[#A56CFF]/20 pt-5">
-                <span className="text-xs text-[#C2B6DC]/75">
+              <div className="mt-10 flex items-center justify-between border-t border-white/[0.08] pt-6">
+                <span className="text-xs text-[#C8BDDF]/70">
                   Explore products &amp; trade opportunities
                 </span>
                 <Link
                   href={current.targetHref}
-                  className="two-tone-pill-btn inline-flex items-center gap-2 px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.12em]"
+                  className="two-tone-pill-btn inline-flex items-center gap-2 px-6 py-3 text-xs font-semibold uppercase tracking-[0.14em]"
                 >
                   Open Page
-                  <ArrowRight className="h-4 w-4 text-[#67C6ED]" />
+                  <ArrowRight className="h-4 w-4 text-[#72C4EC]" />
                 </Link>
               </div>
             </div>

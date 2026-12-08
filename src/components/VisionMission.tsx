@@ -58,51 +58,41 @@ export function VisionMission() {
     <section
       id="vision-mission"
       ref={sectionRef}
-      className="relative overflow-hidden border-b border-[#A56CFF]/20 bg-[#140527] py-20 text-white sm:py-28"
+      className="bg-two-tone-canvas relative overflow-hidden border-b border-white/[0.06] py-28 text-white sm:py-36 lg:py-44"
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_75%_18%,rgba(165,108,255,0.22),transparent_48%),radial-gradient(circle_at_15%_82%,rgba(103,198,237,0.16),transparent_48%)]"
-      />
-
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="max-w-4xl space-y-5">
-          <p className="js-vision-hero text-xs font-semibold uppercase tracking-[0.24em] text-[#67C6ED]">
+      <div className="relative mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
+        <div className="max-w-4xl space-y-7">
+          <p className="js-vision-hero text-xs font-semibold uppercase tracking-[0.24em] text-[#72C4EC]">
             03 — Our Vision
           </p>
-          <h2 className="js-vision-hero text-4xl font-semibold tracking-tight text-white sm:text-6xl lg:leading-[1.04]">
+          <h2 className="js-vision-hero text-4xl font-medium tracking-tight text-white sm:text-6xl lg:leading-[1.08]">
             &ldquo;Caring Today.{" "}
-            <span className="two-tone-gradient-text">
-              Curing Tomorrow.
-            </span>
-            &rdquo;
+            <span className="text-[#A774FF]">Curing Tomorrow.</span>&rdquo;
           </h2>
-          <p className="js-vision-hero max-w-3xl text-lg leading-relaxed text-[#C2B6DC] sm:text-xl">
+          <p className="js-vision-hero max-w-3xl text-lg leading-relaxed text-[#C8BDDF]/85 sm:text-xl sm:leading-relaxed">
             Because{" "}
-            <span className="font-medium text-[#9CE6F8]">
-              Care Is Our Concern
-            </span>
-            , every formulation we bring forward is designed to help doctors
+            <span className="font-medium text-white">Care Is Our Concern</span>,
+            every formulation we bring forward is designed to help doctors
             prescribe with confidence and help patients recover with comfort.
           </p>
         </div>
 
-        <div className="mt-16 border-t border-[#A56CFF]/20 pt-14">
-          <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+        <div className="mt-24 border-t border-white/[0.08] pt-20">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#C59BFF]">
+              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#A774FF]">
                 Our Mission Principles
               </p>
-              <h3 className="mt-1 text-2xl font-semibold text-white sm:text-3xl">
+              <h3 className="mt-2 text-2xl font-medium text-white sm:text-3xl">
                 Six Commitments Behind Every Product
               </h3>
             </div>
-            <p className="text-xs text-[#C2B6DC]/75">
+            <p className="text-xs text-[#C8BDDF]/70">
               Select a principle to highlight
             </p>
           </div>
 
-          <div className="js-mission-grid mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="js-mission-grid mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
             {MISSION_PRINCIPLES.map((item, idx) => {
               const active = activeIndex === idx;
               return (
@@ -110,16 +100,16 @@ export function VisionMission() {
                   key={item.key}
                   type="button"
                   onClick={(e) => handleSelect(idx, e.currentTarget)}
-                  className={`js-mission-card rounded-2xl border p-6 text-left transition ${
+                  className={`js-mission-card rounded-3xl border p-8 text-left transition ${
                     active
-                      ? "border-[#67C6ED]/70 bg-gradient-to-br from-[#1C0835] to-[#121636] shadow-lg shadow-[#A56CFF]/20"
-                      : "border-[#A56CFF]/20 bg-[#090211]/65 hover:border-[#A56CFF]/50"
+                      ? "border-[#A774FF]/70 bg-white/[0.06] shadow-lg shadow-[#A774FF]/10"
+                      : "border-white/[0.08] bg-white/[0.02] hover:border-white/25"
                   }`}
                 >
                   <div className="flex items-center justify-between">
                     <span
-                      className={`tabular-nums text-xs font-bold uppercase tracking-widest ${
-                        active ? "text-[#67C6ED]" : "text-[#C9B9F2]"
+                      className={`tabular-nums text-xs font-semibold uppercase tracking-widest ${
+                        active ? "text-[#72C4EC]" : "text-[#C8BDDF]/75"
                       }`}
                     >
                       {item.key}
@@ -127,15 +117,15 @@ export function VisionMission() {
                     <span
                       className={`h-2 w-2 rounded-full ${
                         active
-                          ? "bg-gradient-to-r from-[#A56CFF] to-[#67C6ED]"
-                          : "bg-[#6D5A92]"
+                          ? "bg-gradient-to-r from-[#A774FF] to-[#72C4EC]"
+                          : "bg-white/20"
                       }`}
                     />
                   </div>
-                  <h4 className="mt-3 text-lg font-semibold text-white">
+                  <h4 className="mt-5 text-lg font-medium text-white">
                     {item.title}
                   </h4>
-                  <p className="mt-2 text-sm leading-relaxed text-[#C2B6DC]">
+                  <p className="mt-3 text-sm leading-[1.7] text-[#C8BDDF]/80">
                     {item.detail}
                   </p>
                 </button>

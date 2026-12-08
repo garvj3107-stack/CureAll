@@ -105,41 +105,39 @@ export function ContactSection() {
     <section
       id="contact"
       ref={sectionRef}
-      className="bg-[#090211] py-20 text-white sm:py-28"
+      className="bg-[#0B0418] py-28 text-white sm:py-36 lg:py-44"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="js-contact-reveal max-w-2xl space-y-3">
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#67C6ED]">
+      <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
+        <div className="js-contact-reveal max-w-2xl space-y-5">
+          <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#72C4EC]">
             08 — Contact CUREALL
           </p>
-          <h2 className="text-3xl font-semibold tracking-tight text-white sm:text-5xl">
+          <h2 className="text-3xl font-medium tracking-tight text-white sm:text-5xl">
             Connect With{" "}
-            <span className="two-tone-gradient-text">
-              CUREALL PHARMACEUTICALS
-            </span>
+            <span className="text-[#A774FF]">CUREALL PHARMACEUTICALS</span>
           </h2>
-          <p className="text-sm leading-relaxed text-[#C2B6DC] sm:text-base">
+          <p className="text-base leading-relaxed text-[#C8BDDF]/85 sm:text-lg">
             Reach out for business enquiries, product literature, stockist
             distribution, or investor and partnership discussions.
           </p>
         </div>
 
-        <div className="mt-10 grid gap-8 lg:grid-cols-12">
-          <div className="js-contact-reveal space-y-5 lg:col-span-5">
-            <div className="two-tone-card rounded-3xl p-7">
+        <div className="mt-16 grid gap-10 lg:grid-cols-12 lg:gap-14">
+          <div className="js-contact-reveal space-y-6 lg:col-span-5">
+            <div className="two-tone-card rounded-3xl p-8">
               <div className="flex items-start justify-between gap-3">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl border border-[#67C6ED]/40 bg-[#67C6ED]/15 text-[#9CE6F8]">
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl border border-[#72C4EC]/35 bg-[#72C4EC]/15 text-[#72C4EC]">
                   <MapPin className="h-5 w-5" />
                 </span>
-                <span className="rounded-full border border-[#A56CFF]/40 bg-[#A56CFF]/15 px-3 py-1 text-xs font-semibold text-[#D8C2FF]">
+                <span className="rounded-full border border-white/15 bg-white/[0.04] px-3.5 py-1 text-xs font-medium text-[#D6CAF2]">
                   Corporate Office
                 </span>
               </div>
 
-              <h3 className="mt-5 text-xl font-semibold text-white">
+              <h3 className="mt-6 text-xl font-medium text-white">
                 {CONTACT_DETAILS.companyName}
               </h3>
-              <address className="mt-3 not-italic text-sm leading-relaxed text-[#C2B6DC]">
+              <address className="mt-4 not-italic text-sm leading-[1.75] text-[#C8BDDF]/85">
                 <p>{CONTACT_DETAILS.officeAddressLine1}</p>
                 <p>{CONTACT_DETAILS.officeAddressLine2}</p>
                 <p className="font-medium text-white">
@@ -148,24 +146,24 @@ export function ContactSection() {
                 <p>{CONTACT_DETAILS.country}</p>
               </address>
 
-              <div className="mt-5 flex flex-wrap gap-2.5">
+              <div className="mt-7 flex flex-wrap gap-3">
                 <a
                   href={CONTACT_DETAILS.mapQueryUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="two-tone-pill-btn inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold uppercase tracking-wider"
+                  className="two-tone-pill-btn inline-flex items-center gap-1.5 px-5 py-2.5 text-xs font-semibold uppercase tracking-wider"
                 >
                   Open in Maps
-                  <ExternalLink className="h-3.5 w-3.5 text-[#67C6ED]" />
+                  <ExternalLink className="h-3.5 w-3.5 text-[#72C4EC]" />
                 </a>
                 <button
                   type="button"
                   onClick={copyAddress}
-                  className="inline-flex items-center gap-1.5 rounded-xl border border-[#A56CFF]/30 bg-[#090211]/75 px-4 py-2 text-xs font-semibold text-[#C2B6DC] transition hover:text-white"
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-white/15 bg-white/[0.04] px-5 py-2.5 text-xs font-medium text-[#C8BDDF] transition hover:text-white"
                 >
                   {copied ? (
                     <>
-                      <Check className="h-3.5 w-3.5 text-[#9CE6F8]" />
+                      <Check className="h-3.5 w-3.5 text-[#72C4EC]" />
                       Copied
                     </>
                   ) : (
@@ -178,47 +176,47 @@ export function ContactSection() {
               </div>
             </div>
 
-            <div className="two-tone-card space-y-3.5 rounded-3xl p-6">
-              <div className="flex items-start gap-3">
-                <Globe className="mt-0.5 h-4 w-4 shrink-0 text-[#67C6ED]" />
+            <div className="two-tone-card space-y-5 rounded-3xl p-8">
+              <div className="flex items-start gap-3.5">
+                <Globe className="mt-0.5 h-4 w-4 shrink-0 text-[#72C4EC]" />
                 <div>
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#C9B9F2]/75">
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#C8BDDF]/65">
                     Websites Listed in Brochures
                   </p>
-                  <p className="mt-1 text-xs font-semibold text-[#9CE6F8]">
+                  <p className="mt-1 text-xs font-medium text-[#72C4EC]">
                     {CONTACT_DETAILS.websites.join(" · ")}
                   </p>
                 </div>
               </div>
-              <div className="flex items-start gap-3">
-                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#C59BFF]" />
+              <div className="flex items-start gap-3.5">
+                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#A774FF]" />
                 <div>
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#C9B9F2]/75">
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#C8BDDF]/65">
                     Email (Placeholder — Update Official Desk)
                   </p>
-                  <p className="mt-1 text-xs text-[#C2B6DC]">
+                  <p className="mt-1 text-xs text-[#C8BDDF]/85">
                     {CONTACT_DETAILS.emailPlaceholder}
                   </p>
                 </div>
               </div>
-              <div className="flex items-start gap-3">
-                <PhoneCall className="mt-0.5 h-4 w-4 shrink-0 text-[#C59BFF]" />
+              <div className="flex items-start gap-3.5">
+                <PhoneCall className="mt-0.5 h-4 w-4 shrink-0 text-[#A774FF]" />
                 <div>
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#C9B9F2]/75">
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#C8BDDF]/65">
                     Phone (Placeholder — Update Official Number)
                   </p>
-                  <p className="mt-1 text-xs text-[#C2B6DC]">
+                  <p className="mt-1 text-xs text-[#C8BDDF]/85">
                     {CONTACT_DETAILS.phonePlaceholder}
                   </p>
                 </div>
               </div>
-              <div className="flex items-start gap-3">
-                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#67C6ED]" />
+              <div className="flex items-start gap-3.5">
+                <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#72C4EC]" />
                 <div>
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#C9B9F2]/75">
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#C8BDDF]/65">
                     Business Hours
                   </p>
-                  <p className="mt-1 text-xs font-medium text-[#C2B6DC]">
+                  <p className="mt-1 text-xs font-medium text-[#C8BDDF]/85">
                     {CONTACT_DETAILS.businessHours}
                   </p>
                 </div>
@@ -230,26 +228,26 @@ export function ContactSection() {
             {submitted ? (
               <div
                 ref={receiptRef}
-                className="two-tone-card flex h-full flex-col justify-center rounded-3xl border-[#67C6ED]/45 p-8"
+                className="two-tone-card flex h-full flex-col justify-center rounded-3xl border-[#72C4EC]/40 p-10"
               >
-                <CheckCircle2 className="h-10 w-10 text-[#9CE6F8]" />
-                <h3 className="mt-4 text-2xl font-semibold text-white">
+                <CheckCircle2 className="h-10 w-10 text-[#72C4EC]" />
+                <h3 className="mt-5 text-2xl font-medium text-white">
                   Enquiry Prepared
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#C2B6DC]">
+                <p className="mt-3 text-sm leading-relaxed text-[#C8BDDF]/85">
                   Thank you, <strong className="text-white">{name || "Partner"}</strong>. Your{" "}
-                  <strong className="text-[#9CE6F8]">{enquiryType}</strong> summary has
+                  <strong className="text-[#72C4EC]">{enquiryType}</strong> summary has
                   been captured in this session. You can reach our CBD Belapur,
                   Navi Mumbai office directly using the contact card alongside.
                 </p>
-                <div className="mt-6">
+                <div className="mt-8">
                   <button
                     type="button"
                     onClick={() => {
                       setSubmitted(false);
                       setMessage("");
                     }}
-                    className="two-tone-pill-btn px-5 py-2.5 text-xs font-semibold uppercase tracking-wider"
+                    className="two-tone-pill-btn px-6 py-3 text-xs font-semibold uppercase tracking-wider"
                   >
                     Send Another Enquiry
                   </button>
@@ -258,18 +256,18 @@ export function ContactSection() {
             ) : (
               <form
                 onSubmit={handleSubmit}
-                className="two-tone-card rounded-3xl p-7 shadow-2xl sm:p-8"
+                className="two-tone-card rounded-3xl p-8 shadow-2xl sm:p-10"
               >
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-2.5">
                   {ENQUIRY_TYPES.map((type) => (
                     <button
                       key={type}
                       type="button"
                       onClick={() => setEnquiryType(type)}
-                      className={`rounded-full px-4 py-1.5 text-xs font-semibold transition ${
+                      className={`rounded-full px-4 py-2 text-xs font-medium transition ${
                         enquiryType === type
-                          ? "bg-gradient-to-r from-[#A56CFF] to-[#67C6ED] text-white shadow-sm"
-                          : "border border-[#A56CFF]/25 bg-[#090211]/75 text-[#C2B6DC] hover:text-white"
+                          ? "bg-gradient-to-r from-[#A774FF] to-[#72C4EC] text-white shadow-sm"
+                          : "border border-white/15 bg-white/[0.03] text-[#C8BDDF] hover:text-white"
                       }`}
                     >
                       {type}
@@ -277,11 +275,11 @@ export function ContactSection() {
                   ))}
                 </div>
 
-                <div className="mt-6 grid gap-4 sm:grid-cols-2">
+                <div className="mt-8 grid gap-5 sm:grid-cols-2">
                   <div>
                     <label
                       htmlFor="contact-name"
-                      className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#C9B9F2]"
+                      className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#D6CAF2]"
                     >
                       Name *
                     </label>
@@ -292,13 +290,13 @@ export function ContactSection() {
                       value={name}
                       onChange={(e) => setName(e.target.value)}
                       placeholder="Your full name"
-                      className="mt-1.5 w-full rounded-xl border border-[#A56CFF]/25 bg-[#090211]/85 px-3.5 py-2.5 text-sm text-white placeholder:text-[#C2B6DC]/45 focus:border-[#67C6ED] focus:outline-none focus:ring-2 focus:ring-[#67C6ED]/25"
+                      className="mt-2 w-full rounded-xl border border-white/15 bg-[#0B0418]/80 px-4 py-3 text-sm text-white placeholder:text-[#C8BDDF]/40 focus:border-[#72C4EC] focus:outline-none focus:ring-2 focus:ring-[#72C4EC]/20"
                     />
                   </div>
                   <div>
                     <label
                       htmlFor="contact-company"
-                      className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#C9B9F2]"
+                      className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#D6CAF2]"
                     >
                       Company / Clinic
                     </label>
@@ -308,13 +306,13 @@ export function ContactSection() {
                       value={company}
                       onChange={(e) => setCompany(e.target.value)}
                       placeholder="Organization name"
-                      className="mt-1.5 w-full rounded-xl border border-[#A56CFF]/25 bg-[#090211]/85 px-3.5 py-2.5 text-sm text-white placeholder:text-[#C2B6DC]/45 focus:border-[#67C6ED] focus:outline-none focus:ring-2 focus:ring-[#67C6ED]/25"
+                      className="mt-2 w-full rounded-xl border border-white/15 bg-[#0B0418]/80 px-4 py-3 text-sm text-white placeholder:text-[#C8BDDF]/40 focus:border-[#72C4EC] focus:outline-none focus:ring-2 focus:ring-[#72C4EC]/20"
                     />
                   </div>
                   <div>
                     <label
                       htmlFor="contact-email"
-                      className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#C9B9F2]"
+                      className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#D6CAF2]"
                     >
                       Email *
                     </label>
@@ -325,13 +323,13 @@ export function ContactSection() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="name@company.com"
-                      className="mt-1.5 w-full rounded-xl border border-[#A56CFF]/25 bg-[#090211]/85 px-3.5 py-2.5 text-sm text-white placeholder:text-[#C2B6DC]/45 focus:border-[#67C6ED] focus:outline-none focus:ring-2 focus:ring-[#67C6ED]/25"
+                      className="mt-2 w-full rounded-xl border border-white/15 bg-[#0B0418]/80 px-4 py-3 text-sm text-white placeholder:text-[#C8BDDF]/40 focus:border-[#72C4EC] focus:outline-none focus:ring-2 focus:ring-[#72C4EC]/20"
                     />
                   </div>
                   <div>
                     <label
                       htmlFor="contact-phone"
-                      className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#C9B9F2]"
+                      className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#D6CAF2]"
                     >
                       Phone
                     </label>
@@ -341,16 +339,16 @@ export function ContactSection() {
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+91 98XXXXXXXX"
-                      className="mt-1.5 w-full rounded-xl border border-[#A56CFF]/25 bg-[#090211]/85 px-3.5 py-2.5 text-sm text-white placeholder:text-[#C2B6DC]/45 focus:border-[#67C6ED] focus:outline-none focus:ring-2 focus:ring-[#67C6ED]/25"
+                      className="mt-2 w-full rounded-xl border border-white/15 bg-[#0B0418]/80 px-4 py-3 text-sm text-white placeholder:text-[#C8BDDF]/40 focus:border-[#72C4EC] focus:outline-none focus:ring-2 focus:ring-[#72C4EC]/20"
                     />
                   </div>
                 </div>
 
-                <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                <div className="mt-5 grid gap-5 sm:grid-cols-2">
                   <div>
                     <label
                       htmlFor="contact-enquiry-type"
-                      className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#C9B9F2]"
+                      className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#D6CAF2]"
                     >
                       Enquiry Type *
                     </label>
@@ -360,7 +358,7 @@ export function ContactSection() {
                       onChange={(e) =>
                         setEnquiryType(e.target.value as EnquiryType)
                       }
-                      className="mt-1.5 w-full rounded-xl border border-[#A56CFF]/25 bg-[#090211]/85 px-3.5 py-2.5 text-sm text-white focus:border-[#67C6ED] focus:outline-none focus:ring-2 focus:ring-[#67C6ED]/25"
+                      className="mt-2 w-full rounded-xl border border-white/15 bg-[#0B0418]/80 px-4 py-3 text-sm text-white focus:border-[#72C4EC] focus:outline-none focus:ring-2 focus:ring-[#72C4EC]/20"
                     >
                       {ENQUIRY_TYPES.map((t) => (
                         <option key={t} value={t}>
@@ -373,7 +371,7 @@ export function ContactSection() {
                   <div>
                     <label
                       htmlFor="contact-product"
-                      className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#C9B9F2]"
+                      className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#D6CAF2]"
                     >
                       Product Reference
                     </label>
@@ -388,7 +386,7 @@ export function ContactSection() {
                           );
                         }
                       }}
-                      className="mt-1.5 w-full rounded-xl border border-[#A56CFF]/25 bg-[#090211]/85 px-3.5 py-2.5 text-sm text-white focus:border-[#67C6ED] focus:outline-none focus:ring-2 focus:ring-[#67C6ED]/25"
+                      className="mt-2 w-full rounded-xl border border-white/15 bg-[#0B0418]/80 px-4 py-3 text-sm text-white focus:border-[#72C4EC] focus:outline-none focus:ring-2 focus:ring-[#72C4EC]/20"
                     >
                       <option value="">General Enquiry</option>
                       {MEDICINES.map((m) => (
@@ -400,10 +398,10 @@ export function ContactSection() {
                   </div>
                 </div>
 
-                <div className="mt-4">
+                <div className="mt-5">
                   <label
                     htmlFor="contact-message"
-                    className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#C9B9F2]"
+                    className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#D6CAF2]"
                   >
                     Message *
                   </label>
@@ -414,17 +412,17 @@ export function ContactSection() {
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     placeholder="Share your business, product, or partnership enquiry..."
-                    className="mt-1.5 w-full rounded-xl border border-[#A56CFF]/25 bg-[#090211]/85 px-3.5 py-2.5 text-sm text-white placeholder:text-[#C2B6DC]/45 focus:border-[#67C6ED] focus:outline-none focus:ring-2 focus:ring-[#67C6ED]/25"
+                    className="mt-2 w-full rounded-xl border border-white/15 bg-[#0B0418]/80 px-4 py-3 text-sm text-white placeholder:text-[#C8BDDF]/40 focus:border-[#72C4EC] focus:outline-none focus:ring-2 focus:ring-[#72C4EC]/20"
                   />
                 </div>
 
-                <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
-                  <p className="text-xs text-[#C2B6DC]/70">
+                <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
+                  <p className="text-xs text-[#C8BDDF]/65">
                     Informational &amp; business enquiry desk
                   </p>
                   <button
                     type="submit"
-                    className="two-tone-pill-btn px-6 py-3 text-xs font-semibold uppercase tracking-[0.14em]"
+                    className="two-tone-pill-btn px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.14em]"
                   >
                     Submit Enquiry
                   </button>

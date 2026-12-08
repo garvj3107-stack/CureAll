@@ -59,75 +59,77 @@ export function InvestorSection() {
     <section
       id="investor-info"
       ref={sectionRef}
-      className="border-b border-[#A56CFF]/20 bg-[#140527] py-20 text-white sm:py-28"
+      className="bg-two-tone-canvas border-b border-white/[0.06] py-28 text-white sm:py-36 lg:py-44"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
-          <div className="js-inv-item space-y-5 lg:col-span-5">
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#67C6ED]">
+      <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
+        <div className="grid gap-16 lg:grid-cols-12 lg:items-start lg:gap-20">
+          <div className="js-inv-item space-y-7 lg:col-span-5">
+            <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#72C4EC]">
               07 — Investor &amp; Business Overview
             </p>
-            <h2 className="text-3xl font-semibold tracking-tight text-white sm:text-5xl">
+            <h2 className="text-3xl font-medium tracking-tight text-white sm:text-5xl lg:leading-[1.12]">
               The Company Behind{" "}
-              <span className="two-tone-gradient-text">the Products.</span>
+              <span className="text-[#A774FF]">the Products.</span>
             </h2>
-            <p className="text-sm leading-relaxed text-[#C2B6DC] sm:text-base">
+            <p className="text-base leading-relaxed text-[#C8BDDF]/85 sm:text-lg">
               Designed for partners and prospective stakeholders seeking a clear
               view of CUREALL PHARMACEUTICALS&apos; product base, therapeutic
               diversity, and commercial focus.
             </p>
 
-            <div className="two-tone-card grid grid-cols-3 gap-3 rounded-2xl p-5">
+            <div className="two-tone-card grid grid-cols-3 gap-4 rounded-2xl p-6">
               <div>
-                <p className="tabular-nums text-2xl font-bold text-[#9CE6F8]">
+                <p className="tabular-nums text-2xl font-semibold text-[#72C4EC]">
                   {MEDICINES.length}
                 </p>
-                <p className="text-[11px] font-medium text-[#C2B6DC]">
+                <p className="mt-1 text-[11px] font-medium text-[#C8BDDF]/80">
                   Catalog Products
                 </p>
               </div>
               <div>
-                <p className="tabular-nums text-2xl font-bold text-[#C59BFF]">
+                <p className="tabular-nums text-2xl font-semibold text-[#A774FF]">
                   {PRODUCT_WORLDS.length}
                 </p>
-                <p className="text-[11px] font-medium text-[#C2B6DC]">
+                <p className="mt-1 text-[11px] font-medium text-[#C8BDDF]/80">
                   Care Verticals
                 </p>
               </div>
               <div>
-                <p className="tabular-nums text-2xl font-bold text-white">8</p>
-                <p className="text-[11px] font-medium text-[#C2B6DC]">
+                <p className="tabular-nums text-2xl font-semibold text-white">
+                  8
+                </p>
+                <p className="mt-1 text-[11px] font-medium text-[#C8BDDF]/80">
                   Dosage Forms
                 </p>
               </div>
             </div>
 
-            <div className="pt-1">
+            <div className="pt-2">
               <Link
                 href="/contact?enquiry=Investor%20%2F%20Partnership%20Enquiry"
-                className="two-tone-pill-btn inline-flex items-center gap-2 px-5 py-3 text-xs font-semibold uppercase tracking-[0.12em]"
+                className="two-tone-pill-btn inline-flex items-center gap-2 px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.14em]"
               >
                 Partner &amp; Investor Enquiries
-                <ArrowRight className="h-4 w-4 text-[#67C6ED]" />
+                <ArrowRight className="h-4 w-4 text-[#72C4EC]" />
               </Link>
             </div>
           </div>
 
-          <div className="grid gap-5 sm:grid-cols-2 lg:col-span-7">
+          <div className="grid gap-6 sm:grid-cols-2 lg:col-span-7 lg:gap-8">
             {INVESTOR_PILLARS.map((card) => {
               const Icon = card.icon;
               return (
                 <div
                   key={card.title}
-                  className="js-inv-item two-tone-card rounded-3xl p-6 transition hover:border-[#67C6ED]/50"
+                  className="js-inv-item two-tone-card rounded-3xl p-8 transition hover:border-[#A774FF]/45"
                 >
-                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#A56CFF]/35 bg-gradient-to-br from-[#A56CFF]/20 to-[#67C6ED]/15 text-[#9CE6F8]">
+                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#A774FF]/30 bg-[#A774FF]/15 text-[#72C4EC]">
                     <Icon className="h-5 w-5" />
                   </span>
-                  <h3 className="mt-4 text-lg font-semibold text-white">
+                  <h3 className="mt-5 text-lg font-medium text-white">
                     {card.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#C2B6DC]">
+                  <p className="mt-3 text-sm leading-[1.7] text-[#C8BDDF]/80">
                     {card.body}
                   </p>
                 </div>
